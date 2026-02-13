@@ -63,6 +63,17 @@ python memory_local.py handoff \
 4. Open clean session/model
 5. Continue from handoff only
 
+## OpenClaw Skill included
+
+This repository includes a reusable OpenClaw skill:
+- `skills/local-semantic-handoff/SKILL.md`
+
+It standardizes the full flow:
+- technical log
+- handoff generation
+- clean session/model continuation
+- on-demand semantic lookup
+
 ## Project structure
 
 ```text
@@ -72,7 +83,10 @@ local-semantic-handoff/
 ├── DISCLAIMER.md
 ├── LICENSE
 ├── .gitignore
-└── README.md
+├── README.md
+└── skills/
+    └── local-semantic-handoff/
+        └── SKILL.md
 ```
 
 ## Disclaimer
