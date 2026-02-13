@@ -1,6 +1,8 @@
 # local-semantic-handoff
 
-Local-first Python utility for:
+Local-first Python utility for **OpenClaw** workflows.
+
+It provides:
 1) semantic search over `MEMORY.md` + `memory/*.md`
 2) compact handoff summaries for model/session transitions
 
@@ -33,7 +35,7 @@ pip install -r requirements.txt
 ### 1) Build index
 
 ```bash
-python memory_local.py index --workspace "C:\Users\Ale\.openclaw\workspace"
+python memory_local.py index --workspace "C:\Users\<username>\.openclaw\workspace"
 ```
 
 ### 2) Search memory
